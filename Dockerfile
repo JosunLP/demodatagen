@@ -1,7 +1,7 @@
 # ── Build stage ───────────────────────────────────────────────────────
 # The builder tracks a current stable toolchain (the MSRV is checked in CI);
 # builder and runtime share the same Debian release so glibc matches.
-FROM rust:1.97-slim-trixie AS builder
+FROM rust:1.100-slim-trixie AS builder
 
 WORKDIR /app
 COPY . .

@@ -5,6 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] - 2026-12-08
+
+A maintenance release: every dependency is on its latest version again, and
+the Docker image builds with a current toolchain. No functional changes;
+seeded output (including YAML) is byte-for-byte identical to 0.6.2.
+
+### Changed
+
+- **`serde-saphyr` 2.1 → 3.0.** No code changes were needed, and generated
+  YAML is unchanged.
+- **`rust_xlsxwriter` 0.102 → 0.105.**
+- Refreshed the whole lockfile (`clap` 4.6.10, `serde_json` 1.0.157, `zip`
+  9.9, `console` 0.16.8, `env_logger` 0.11.12, `rustls` 0.23.48, `ureq` 3.6,
+  `self_update` 1.3.4, …). The duplicate `getrandom` 0.2 copy dropped out of
+  the graph. The MSRV stays at **1.89** (checked locally with
+  `cargo +1.89 check --all-targets`).
+- **Docker image:** the builder moves from `rust:1.97-slim-trixie` to
+  `rust:1.100-slim-trixie`; the runtime stays on `debian:trixie-slim`.
+- **CI:** all GitHub Actions were already on their latest major versions, so
+  the workflows are unchanged.
+
 ## [0.6.2] - 2026-11-17
 
 A maintenance release: every dependency is on its latest version, the
