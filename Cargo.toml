@@ -1,6 +1,6 @@
 [package]
 name = "demodatagen"
-version = "0.6.2"
+version = "0.6.3"
 edition = "2024"
 rust-version = "1.89"
 description = "A fast, offline, fully internationalized CLI and library for generating realistic demo files in 40 formats, 16 data locales, and 15 interface languages"
@@ -22,7 +22,7 @@ clap_complete = "4.6"
 # Serialization
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-serde-saphyr = "2.1"
+serde-saphyr = "3.0"
 toml = "1.2"
 csv = "1"
 
@@ -56,7 +56,7 @@ tar = "0.4"
 flate2 = "1.1"
 
 # Documents
-rust_xlsxwriter = "0.102"
+rust_xlsxwriter = "0.105"
 
 # Error handling
 thiserror = "2.0"
